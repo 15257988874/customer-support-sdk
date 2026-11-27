@@ -1,0 +1,9 @@
+{
+  "name": "@customer-support/web-components",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "dependencies": {"@customer-support/core": "0.1.0"},
+  "scripts": {"build": "tsc -p tsconfig.json", "lint": "oxlint src"}
+}
